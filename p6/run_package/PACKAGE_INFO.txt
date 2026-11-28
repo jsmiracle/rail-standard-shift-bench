@@ -1,0 +1,22 @@
+P6 run package (research/pilot_P6/run_package), version 2 after amendment 1 (D-231: completions sampled two at a time, time limit 90 min, smoke memory check).
+Pre-registration: research/pilot_P6/PREREG_P6_ko.md (D-230) and AMENDMENT_1_ko.md (D-231).
+Run: powershell -ExecutionPolicy Bypass -File .\run_all_windows.ps1   (README_RU.md; new folder C:\p6b). Needs C:\p2 (Python, model cache) and C:\p4\adapters\sft_s1..s3.
+No railway engine and no gold answers of the evaluation items are in this package (train_p6.jsonl holds the gold of the TRAINING rows only).
+P6_COMMIT.txt holds the hash of the commit that froze the pre-registration with amendment 1.
+
+sha256 of the package files:
+ac2be2d35bb494dd744f26062e68920ef6e7b0c4f64bc72f96da1a332dc42b4b  README_RU.md
+e06cf5a67aff53b31ff80b3fff5bdbb0226344e3848515f2dc5289e2c30218a1  config/p6_config.json
+c95f5dcb7629e4696ded44484bb8f4b280a866bc5c9d1be32878c7abec3376e8  data/MANIFEST.json
+a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5  data/items_p5.jsonl
+f5bbe53784ae1b9e9ff9feceb33d171fa575636497139e7cbf23b3bd04eb94b6  data/items_p6_test.jsonl
+705b98a25f20ac33a44719dd1ee6ba47dfe4ad9b195778de1f34ed2b98664233  data/train_p6.jsonl
+8b0bf94707963486c1bd8104093f69f9221e2f83a1a42ba8e38103032be83c5b  run_all_windows.ps1
+4edf6bf70917dc50d7617ffc1cba906ec36cf86b99be0ad0798cef186e22e752  scripts/common.py
+c8b8965861e471f3b818b190a7839b08aada1e24937099178d3ec3c97ce786db  scripts/env_report.py
+6486ef8a8f5f032a4af2b8143318bcf05335dea488977c98036723e1dbb0f148  scripts/grpo_p6.py
+938cba5de66bda7fe74990f29fd86aa871b98ff25dd571798537897c9d9d011f  scripts/pack_p6.py
+f4c0ca523c6312d462a86c0c639b3159cbb246c6d6dfba48cf7b5b3c9e8b3d6f  scripts/railcheck.py
+419e2f2f19625e4798b20d78a2b7173df268a95d8eaff0eca9f67652605d10b5  scripts/run_infer.py
+a9c5988da2cb7841418252d695f20f4d91b4f2bc924aa92b1ce05acdb715e0ce  tests/make_tiny_adapter.py
+a367ac246acd9b6e49c0b607372bc099cc7c0d79b24130f602df542144bc7ea3  tests/rehearse_mock.py

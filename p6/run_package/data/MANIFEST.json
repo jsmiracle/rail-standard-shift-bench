@@ -1,0 +1,13 @@
+{
+ "source": "P6 generator research/pilot_P6/code/p6gen/gen_p6.py (deterministic) and the P5 items file; engine tag engine-ref-7fed2c6 for the gold verdicts",
+ "note": "train_p6.jsonl holds the training rows WITH gold (reward needs it; article 제11조, virtual values under a fictional notice). items_p6_test.jsonl (format-test, articles 제7조·제9조) and items_p5.jsonl (P5 real documents) hold prompts only; their gold stays on the Mac.",
+ "sha256": {
+  "train_p6.jsonl": "705b98a25f20ac33a44719dd1ee6ba47dfe4ad9b195778de1f34ed2b98664233",
+  "items_p6_test.jsonl": "f5bbe53784ae1b9e9ff9feceb33d171fa575636497139e7cbf23b3bd04eb94b6",
+  "items_p5.jsonl": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5"
+ },
+ "gold_sha256_not_shipped": {
+  "test_p6_gold.jsonl": "f76b770989d3f7b5ebe3f577a330d4063a3467b2185dbdca232fd93876dbb0d4",
+  "p5 gold.jsonl": "62038152b5bba90db745b6fcc8d29a1e83a825d8ff1abe459abf9dd2a14e51b0"
+ }
+}

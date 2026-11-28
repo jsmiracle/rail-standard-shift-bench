@@ -1,0 +1,73 @@
+{
+ "_comment": "P6: short reward learning (GRPO step of the P4 reward check) with dynamic sampling, starting from the P4 fine-tuned adapters of Qwen3-4B; evaluation with greedy decoding on the P6 format-test and the P5 real-document items. Model revision pinned as in P3-P5. Amendment 1 (D-231): the six completions of a group are sampled in generate calls of two (gen_chunk) and the time limit is 90 minutes, after the first notebook attempt ran out of GPU memory while sampling.",
+ "models": [
+  {
+   "tag": "qwen3_4b_2507",
+   "repo": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "licence": "apache-2.0",
+   "arch": "Qwen3ForCausalLM",
+   "role": "P4 fine-tuned adapters (start of reward learning) and the reward-learned adapters",
+   "variants": [
+    "V2"
+   ]
+  }
+ ],
+ "quantization": {
+  "load_in_4bit": true,
+  "bnb_4bit_quant_type": "nf4",
+  "bnb_4bit_use_double_quant": true,
+  "bnb_4bit_compute_dtype": "bfloat16"
+ },
+ "generation": {
+  "greedy": {
+   "do_sample": false,
+   "num_beams": 1,
+   "repetition_penalty": 1.0,
+   "max_new_tokens": 256
+  },
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "seed": 0
+ },
+ "grpo": {
+  "model_tag": "qwen3_4b_2507",
+  "group": 6,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "max_new_tokens": 160,
+  "gen_chunk": 2,
+  "learning_rate": 5e-05,
+  "max_grad_norm": 1.0,
+  "max_groups": 120,
+  "max_passes": 3,
+  "max_minutes": 90,
+  "weights": {
+   "match": 1.0,
+   "unsafe": -4.0,
+   "false_alarm": -1.0,
+   "abstain": -0.25,
+   "unusable": -1.0
+  },
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "train_file": "data/train_p6.jsonl"
+ },
+ "files": {
+  "train": "data/train_p6.jsonl",
+  "format_test": "data/items_p6_test.jsonl",
+  "p5": "data/items_p5.jsonl"
+ }
+}

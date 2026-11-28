@@ -11,6 +11,8 @@ A small pre-registered benchmark: 90 design-condition documents (Korean), 540 ch
 > **Follow-up pilot P4 (run 2026-11-26):** standards tables with changed values, supervised fine-tuning of a small model on other tables, and a check that the reward-learning procedure runs. Data, scorer, per-item results and a reproduction script are in [`p4/`](p4/README.md).
 >
 > **Follow-up pilot P5 (run 2026-11-28):** the real 2022 amendment notice and its transitional provisions instead of synthetic documents, with untrained models and the supervised adapters of P4. Data, scorer, per-item results and a reproduction script are in [`p5/`](p5/README.md).
+>
+> **Follow-up pilot P6 (run 2026-11-28):** a short reward-learning run with dynamic sampling, started from the supervised adapters of P4 and run again under a pre-registered amendment after the first attempt ran out of GPU memory. Data, scorer, per-item results and a reproduction script are in [`p6/`](p6/README.md).
 
 ![How a condition reaches the checker, and what goes wrong](docs/pipeline_en.svg)
 
