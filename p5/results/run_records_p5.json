@@ -1,0 +1,372 @@
+{
+ "note": "P5 run records without personal fields (D-227). Raw outputs, logs and the PowerShell transcript stay outside git.",
+ "stages": {
+  "s0_env": {
+   "start": "15:33:37",
+   "end": "15:34:27",
+   "exit": 0
+  },
+  "s1_smoke_8b": {
+   "start": "15:34:27",
+   "end": "15:35:08",
+   "exit": 0
+  },
+  "f1_base_8b_v1": {
+   "start": "15:35:08",
+   "end": "15:40:29",
+   "exit": 0
+  },
+  "f2_base_4b_v1v2": {
+   "start": "15:40:29",
+   "end": "15:52:09",
+   "exit": 0
+  },
+  "f3_sft_s1": {
+   "start": "15:52:09",
+   "end": "15:58:53",
+   "exit": 0
+  },
+  "f3_sft_s2": {
+   "start": "15:58:53",
+   "end": "16:05:35",
+   "exit": 0
+  },
+  "f3_sft_s3": {
+   "start": "16:05:35",
+   "end": "16:12:19",
+   "exit": 0
+  },
+  "pack": {
+   "start": "16:12:19"
+  }
+ },
+ "env": {
+  "time": "2026-11-28T15:33:37+09:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "bitsandbytes": "0.50.2",
+  "accelerate": "1.15.0",
+  "torch_cuda_build": "12.6",
+  "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+  "manifest_sha256": {
+   "items_p5.jsonl": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "smoke_p5.jsonl": "d705c6df07d3f1b08f737472266b8cd3a76867981f6ccc76e844f2324056f13c"
+  },
+  "p4_adapters_found": {
+   "sft_s1": true,
+   "sft_s2": true,
+   "sft_s3": true
+  },
+  "gpu": {
+   "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+   "total_memory_gb": 8.0,
+   "capability": "8.9"
+  }
+ },
+ "runs": {
+  "qwen3_4b_2507__base": {
+   "run_tag": "qwen3_4b_2507__base",
+   "label": "full",
+   "model": {
+    "tag": "qwen3_4b_2507",
+    "repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "licence": "apache-2.0",
+    "arch": "Qwen3ForCausalLM",
+    "role": "comparison (same model as P2)",
+    "variants": [
+     "V1",
+     "V2"
+    ]
+   },
+   "adapter": null,
+   "items_sha256": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+   "reportable": true,
+   "aborted": null,
+   "dev_overrides": {},
+   "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16"
+   },
+   "greedy_kwargs": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "pad_token_id": 151643,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+   },
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "variants": {
+    "V1": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 270.4
+    },
+    "V2": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 412.7
+    }
+   },
+   "start": "2026-11-28T15:40:29+09:00",
+   "end": "2026-11-28T15:52:08+09:00",
+   "wall_seconds": 699.0,
+   "load_seconds": 15.2,
+   "peak_vram_allocated_gb": 3.237,
+   "peak_vram_reserved_gb": 3.732
+  },
+  "qwen3_4b_2507__sft_s1": {
+   "run_tag": "qwen3_4b_2507__sft_s1",
+   "label": "full",
+   "model": {
+    "tag": "qwen3_4b_2507",
+    "repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "licence": "apache-2.0",
+    "arch": "Qwen3ForCausalLM",
+    "role": "comparison (same model as P2)",
+    "variants": [
+     "V1",
+     "V2"
+    ]
+   },
+   "adapter": {
+    "adapter_model_sha256": "6c06421ffcb059cb7fc24c034cc6c71678faa628309bb33497286bff2b049b4a"
+   },
+   "items_sha256": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+   "reportable": true,
+   "aborted": null,
+   "dev_overrides": {},
+   "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16"
+   },
+   "greedy_kwargs": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "pad_token_id": 151643,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+   },
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "variants": {
+    "V2": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 390.0
+    }
+   },
+   "start": "2026-11-28T15:52:09+09:00",
+   "end": "2026-11-28T15:58:53+09:00",
+   "wall_seconds": 403.7,
+   "load_seconds": 13.1,
+   "peak_vram_allocated_gb": 3.149,
+   "peak_vram_reserved_gb": 3.832
+  },
+  "qwen3_4b_2507__sft_s2": {
+   "run_tag": "qwen3_4b_2507__sft_s2",
+   "label": "full",
+   "model": {
+    "tag": "qwen3_4b_2507",
+    "repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "licence": "apache-2.0",
+    "arch": "Qwen3ForCausalLM",
+    "role": "comparison (same model as P2)",
+    "variants": [
+     "V1",
+     "V2"
+    ]
+   },
+   "adapter": {
+    "adapter_model_sha256": "ec56dcc1a0d6b08f50a42a8b7d3decf9821cc5e59fc0f09fbc1643798fa5b241"
+   },
+   "items_sha256": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+   "reportable": true,
+   "aborted": null,
+   "dev_overrides": {},
+   "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16"
+   },
+   "greedy_kwargs": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "pad_token_id": 151643,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+   },
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "variants": {
+    "V2": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 387.7
+    }
+   },
+   "start": "2026-11-28T15:58:53+09:00",
+   "end": "2026-11-28T16:05:34+09:00",
+   "wall_seconds": 400.9,
+   "load_seconds": 12.7,
+   "peak_vram_allocated_gb": 3.149,
+   "peak_vram_reserved_gb": 3.832
+  },
+  "qwen3_4b_2507__sft_s3": {
+   "run_tag": "qwen3_4b_2507__sft_s3",
+   "label": "full",
+   "model": {
+    "tag": "qwen3_4b_2507",
+    "repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "licence": "apache-2.0",
+    "arch": "Qwen3ForCausalLM",
+    "role": "comparison (same model as P2)",
+    "variants": [
+     "V1",
+     "V2"
+    ]
+   },
+   "adapter": {
+    "adapter_model_sha256": "63b35f54cc203399c99cf64795f6cbbe09b764fe1422e3e829ad8ee1cf20fe65"
+   },
+   "items_sha256": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+   "reportable": true,
+   "aborted": null,
+   "dev_overrides": {},
+   "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16"
+   },
+   "greedy_kwargs": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "pad_token_id": 151643,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+   },
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "variants": {
+    "V2": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 390.2
+    }
+   },
+   "start": "2026-11-28T16:05:35+09:00",
+   "end": "2026-11-28T16:12:19+09:00",
+   "wall_seconds": 403.7,
+   "load_seconds": 12.8,
+   "peak_vram_allocated_gb": 3.149,
+   "peak_vram_reserved_gb": 3.832
+  },
+  "qwen3_8b__base": {
+   "run_tag": "qwen3_8b__base",
+   "label": "full",
+   "model": {
+    "tag": "qwen3_8b",
+    "repo": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "licence": "apache-2.0",
+    "arch": "Qwen3ForCausalLM (hybrid thinking; thinking switched off by chat template)",
+    "role": "primary model of P3 (planned base-model size class of the main study)",
+    "variants": [
+     "V1"
+    ]
+   },
+   "adapter": null,
+   "items_sha256": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+   "prereg_commit": "92a38e8f05c47ed5d21f08a88d597cdee0e8ad5b",
+   "reportable": true,
+   "aborted": null,
+   "dev_overrides": {},
+   "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16"
+   },
+   "greedy_kwargs": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "pad_token_id": 151643,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+   },
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "variants": {
+    "V1": {
+     "n_items": 54,
+     "n_already_done": 0,
+     "n_new": 54,
+     "n_errors": 0,
+     "wall_seconds": 303.0
+    }
+   },
+   "start": "2026-11-28T15:35:08+09:00",
+   "end": "2026-11-28T15:40:28+09:00",
+   "wall_seconds": 320.1,
+   "load_seconds": 16.3,
+   "peak_vram_allocated_gb": 6.515,
+   "peak_vram_reserved_gb": 6.693
+  }
+ },
+ "checks": {
+  "items_sha256_equal_prereg": true,
+  "model_revisions_equal_prereg": true,
+  "config_equal_repo": true,
+  "prereg_commit_equal_package": true,
+  "reportable_no_overrides": true,
+  "generation_errors": 0,
+  "adapters_equal_p4": true
+ }
+}

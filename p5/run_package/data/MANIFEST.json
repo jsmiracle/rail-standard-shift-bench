@@ -1,0 +1,9 @@
+{
+ "source": "P5 generator research/pilot_P5/code/p5gen (deterministic); engine tag engine-ref-7fed2c6 for the gold verdicts",
+ "note": "Prompts only (V1 = P3 V1, V2 = P4 V2). Gold conditions, candidate design values and gold verdicts are not in this package (research/pilot_P5/data/gold.jsonl stays on the Mac).",
+ "sha256": {
+  "items_p5.jsonl": "a3f7b11185d722b45fecdceec3f3bb59979d1c5179b8c11ffc739672682dd2f5",
+  "smoke_p5.jsonl": "d705c6df07d3f1b08f737472266b8cd3a76867981f6ccc76e844f2324056f13c"
+ },
+ "gold_sha256_not_shipped": "62038152b5bba90db745b6fcc8d29a1e83a825d8ff1abe459abf9dd2a14e51b0"
+}

@@ -1,0 +1,24 @@
+{
+ "sanity_fail": [],
+ "official_mismatch": [],
+ "counts": {
+  "items_by_set": {
+   "RA": 18,
+   "RT": 18,
+   "RP": 18
+  },
+  "items_by_set_sub": {
+   "RA:changed": 2,
+   "RT:changed": 2,
+   "RP:changed": 2,
+   "RA:same": 16,
+   "RT:same": 16,
+   "RP:same": 16
+  },
+  "items": 54,
+  "pairs": 324,
+  "gold_violation_pairs": 160,
+  "zone_pairs_between_editions": 17,
+  "max_document_chars": 1739
+ }
+}
