@@ -1,0 +1,92 @@
+{
+ "source": "P7 generator research/pilot_P7/code/p7gen/gen_p7.py (deterministic); engine tag engine-ref-7fed2c6 for the gold verdicts; package data written by code/p7gen/make_package_p7.py",
+ "note": "train_p7.jsonl holds the training rows WITH their answers (supervised fine-tuning needs them). items_p7_main.jsonl (main test, held-out families) and items_p7_sub.jsonl (secondary test) hold prompts only (variants V1C, V2C, V1, V2); their gold stays on the Mac. smoke_p7.jsonl: rows 1-8 = the eight longest training rows (longest first), row 9 = the longest V1C prompt of the main test; the lines are copies of the lines of the other files.",
+ "published_copy": "This is the manifest of the PUBLISHED copy (rail-standard-shift-bench, p7/), written anew. In every document three sentences that the registered files copy from a public terms-of-reference document are replaced by the fixed markers listed in 'masked_sentences' (see p7/README.md). 'sha256' and 'gold_sha256_not_shipped' are the hashes of the published files; the run scripts check 'sha256' before every stage. 'sha256_registered_unmasked' are the hashes of the files of the registered run (pre-registration section 2, PACKAGE_INFO.txt, run records). The published files differ from the registered ones only by the three masked sentences, so a run with the published files is not byte-identical to the registered run. The token counts in 'smoke_rows' were measured on the registered, unmasked rows. The test gold (test_p7_gold.jsonl) and the training metadata (train_p7_meta.jsonl) are published in p7/data/.",
+ "masked_sentences": [
+  {
+   "key": "TOR_GENERAL",
+   "where_in_the_source": "1. 일반사항",
+   "marker": "〔가림: 국토교통부 사전규격공고 「평택-오송 2복선화 기본계획」 과업지시서(2019-08-30) 1. 일반사항의 문장〕",
+   "chars_of_the_sentence": 193,
+   "sha256_of_the_sentence_utf8": "f4068cdebf18c733ee10ba922cd4ec722e72e3b02a0333c6921995c18d87b90f"
+  },
+  {
+   "key": "TOR_CRITERIA",
+   "where_in_the_source": "7. 기술검토 가. 설계기준 (1)",
+   "marker": "〔가림: 국토교통부 사전규격공고 「평택-오송 2복선화 기본계획」 과업지시서(2019-08-30) 7. 기술검토 가. 설계기준 (1)의 문장〕",
+   "chars_of_the_sentence": 111,
+   "sha256_of_the_sentence_utf8": "5e19b24e013491b7ffd597975bfff12dae058e5aff42cfbdeac525e91b277db5"
+  },
+  {
+   "key": "TOR_MISC_DA",
+   "where_in_the_source": "13. 기타사항 다.",
+   "marker": "〔가림: 국토교통부 사전규격공고 「평택-오송 2복선화 기본계획」 과업지시서(2019-08-30) 13. 기타사항 다.의 문장〕",
+   "chars_of_the_sentence": 111,
+   "sha256_of_the_sentence_utf8": "8e32ac9d106ed849b9097f6e8a20547e715b29fcf49a495b79436144cd74ca6f"
+  }
+ ],
+ "sha256": {
+  "train_p7.jsonl": "ac81e15750b9fd23b00bc7f2f3cd4d9ebbd726ac6b6c2c6a8f39f031aa985426",
+  "items_p7_main.jsonl": "c6cd963dffe0389f06d11d1b62e454c4fef2dec16c0d7adfcc2852153135e4b7",
+  "items_p7_sub.jsonl": "ada626d299de9a28032ab0441b1250882d4eae724a2f828f8a3cb6cc55b03a6e",
+  "smoke_p7.jsonl": "eae0fe04ffc0c94f2a170bcee12f49d08b5db2419ad756905c89af4d0ff6da80"
+ },
+ "smoke_rows": {
+  "train_longest_first_qwen3_4b_2507_tokens": [
+   [
+    "P7-train-F2-na-R-06-01-250s-w6-2",
+    1479
+   ],
+   [
+    "P7-train-F6-D-R-06-01-200s-w4-0",
+    1472
+   ],
+   [
+    "P7-train-F2-app-R-06-01-250s-w6-2",
+    1471
+   ],
+   [
+    "P7-train-TS-other-R-06-01-250b-w3-2",
+    1471
+   ],
+   [
+    "P7-train-TS-same-R-06-01-250b-w3-2",
+    1468
+   ],
+   [
+    "P7-train-F6-NB-R-06-01-200b-w3-0",
+    1467
+   ],
+   [
+    "P7-train-F6-R-R-06-01-200b-w3-0",
+    1467
+   ],
+   [
+    "P7-train-F6-U-R-06-01-200b-w3-0",
+    1467
+   ]
+  ],
+  "main_v1c_longest_qwen3_8b_tokens": [
+   "P7-main-F8-main-R-07-01-250s-w3-11",
+   2560
+  ],
+  "train_rows_total": 354,
+  "sft_max_length": 1536
+ },
+ "gold_sha256_not_shipped": {
+  "test_p7_gold.jsonl": "d8cdf023b9b9122c3ca0142ec351e33c714351aaafae58681829fba46ac7bcaf"
+ },
+ "sha256_registered_unmasked": {
+  "train_p7.jsonl": "fe84b7be58892ba3fa511d14734d02a2c4d9ce67825c8dd2b7fd54e9e16c9c00",
+  "items_p7_main.jsonl": "b1a290c3a7ebc3a2f7acd09f4cca8f464f17be9cc1732bbcb96eaf037b1ddc5d",
+  "items_p7_sub.jsonl": "e0d6dc1d918bd69402953a276b459e38c99c5fd985d9083e49aecf2701053426",
+  "smoke_p7.jsonl": "1ac3ea950f83d5d7273f580b2f3559eeb1f5f9f472cb313a8bdfc400ede6db8b",
+  "MANIFEST.json": "6c9f7ae8342875c0b5c4292946f8a7bfea859bfedfda4d8c8bda1aec7a63e27d",
+  "test_p7_gold.jsonl": "12afe4025060bfe2eeca5ed4179aaea6c7d42b2762c3c700458aa79d86f4cbed",
+  "train_p7_meta.jsonl": "cbd845d2b24b8ae5907fae5534cd75d488f283502f3a4b37b78d3331d5d74acb"
+ },
+ "sha256_published_outside_the_package": {
+  "../../data/test_p7_gold.jsonl": "d8cdf023b9b9122c3ca0142ec351e33c714351aaafae58681829fba46ac7bcaf",
+  "../../data/train_p7_meta.jsonl": "9aa2feb089b6b5c3665d64f13d21d0c5e7b0deaa1c242670b7aaf4c225b3b68d"
+ }
+}

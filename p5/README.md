@@ -56,6 +56,8 @@ In every run no answer abstained by itself; the only held items are the 2 answer
 
 Not included: raw model outputs and run logs (they contain machine and user names), the item generator (it calls the authors' verification engine) and the run guide of the package.
 
+Internal labels in the verbatim pre-registration: a D-number (for example `D-223`) is a number in the authors' decision log; '짝 비교 채점의 심사위원' (the reviewers of the pairwise scoring) means an internal mock review that the authors used to check drafts, unrelated to the review of any funding agency; `C:\p2`, `C:\p4\adapters` and similar paths are working folders of the laptop.
+
 ## Reproduce
 
 ```

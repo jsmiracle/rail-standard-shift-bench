@@ -1,0 +1,212 @@
+{
+ "counts": {
+  "train": {
+   "items": 354,
+   "by_family": {
+    "F0": 54,
+    "F1": 48,
+    "F3": 48,
+    "F5": 48,
+    "F2": 48,
+    "F6": 60,
+    "TS": 48
+   },
+   "by_family_sub": {
+    "F0:N0": 54,
+    "F1:T": 24,
+    "F1:N": 24,
+    "F3:app": 24,
+    "F3:na": 24,
+    "F5:L": 24,
+    "F5:S": 24,
+    "F2:V": 24,
+    "F2:app": 12,
+    "F2:na": 12,
+    "F6:U": 12,
+    "F6:R": 12,
+    "F6:D": 12,
+    "F6:NB": 12,
+    "F6:X": 12,
+    "TS:same": 24,
+    "TS:other": 24
+   },
+   "by_rule": {
+    "R-06-01": 120,
+    "R-07-01": 60,
+    "R-09-01": 6,
+    "R-10-01": 48,
+    "R-11-02": 96,
+    "R-11-04": 18,
+    "R-11-05": 6
+   },
+   "wordings_by_family": {
+    "F0": 6,
+    "F1": 6,
+    "F2": 6,
+    "F3": 6,
+    "F5": 6,
+    "F6": 6,
+    "TS": 6
+   },
+   "pairs": 2124,
+   "gold_violation_pairs": 1143,
+   "specific_not_binding_items": 120,
+   "max_document_chars": 1051
+  },
+  "main": {
+   "items": 104,
+   "by_family": {
+    "F4": 36,
+    "F8": 24,
+    "F4+F6": 24,
+    "F7": 20
+   },
+   "by_family_sub": {
+    "F4:G": 12,
+    "F4:R": 12,
+    "F4:O": 12,
+    "F8:conn": 12,
+    "F8:main": 12,
+    "F4+F6:G": 12,
+    "F4+F6:O": 12,
+    "F7:in": 10,
+    "F7:out": 10
+   },
+   "by_rule": {
+    "R-06-01": 36,
+    "R-10-01": 14,
+    "R-11-02": 36,
+    "R-07-01": 14,
+    "R-09-01": 4
+   },
+   "wordings_by_family": {
+    "F4": 3,
+    "F4F6": 3,
+    "F7": 3,
+    "F8": 3
+   },
+   "pairs": 624,
+   "gold_violation_pairs": 324,
+   "specific_not_binding_items": 58,
+   "max_document_chars": 1167,
+   "specific_not_binding_share": 0.5577
+  },
+  "sub": {
+   "items": 70,
+   "by_family": {
+    "F0": 10,
+    "F1": 10,
+    "F3": 10,
+    "F5": 10,
+    "F2": 10,
+    "F6": 10,
+    "TS": 10
+   },
+   "by_family_sub": {
+    "F0:N0": 10,
+    "F1:T": 5,
+    "F1:N": 5,
+    "F3:app": 5,
+    "F3:na": 5,
+    "F5:L": 5,
+    "F5:S": 5,
+    "F2:V": 4,
+    "F2:app": 3,
+    "F2:na": 3,
+    "F6:U": 2,
+    "F6:NB": 2,
+    "F6:R": 2,
+    "F6:D": 2,
+    "F6:X": 2,
+    "TS:same": 5,
+    "TS:other": 5
+   },
+   "by_rule": {
+    "R-06-01": 27,
+    "R-07-01": 12,
+    "R-09-01": 1,
+    "R-10-01": 9,
+    "R-11-02": 17,
+    "R-11-04": 3,
+    "R-11-05": 1
+   },
+   "wordings_by_family": {
+    "F0": 3,
+    "F1": 3,
+    "F2": 3,
+    "F3": 3,
+    "F5": 3,
+    "F6": 3,
+    "TS": 3
+   },
+   "pairs": 420,
+   "gold_violation_pairs": 230,
+   "specific_not_binding_items": 24,
+   "max_document_chars": 1092
+  }
+ },
+ "sanity_fail": [],
+ "engine_none": [],
+ "engine_vs_inequality": [],
+ "v1c_examples": [
+  {
+   "family": "F1",
+   "sub": "T",
+   "template": "F1-w2",
+   "rule": "R-11-02",
+   "V": 250,
+   "track": "slab",
+   "values": [
+    24000.0
+   ],
+   "chainages": [
+    24600
+   ],
+   "dates": [
+    "2027년 10월 14일"
+   ],
+   "decisive": "종곡선 반경: 24,000m 이상"
+  },
+  {
+   "family": "F3",
+   "sub": "na",
+   "template": "F3-w1",
+   "rule": "R-06-01",
+   "V": 250,
+   "track": "ballast",
+   "values": [
+    3600.0
+   ],
+   "chainages": [
+    31200,
+    34800,
+    21400
+   ],
+   "dates": [
+    "2028년 4월 26일"
+   ],
+   "decisive": "250 | 2,900 | 2,400"
+  },
+  {
+   "family": "F6",
+   "sub": "U",
+   "template": "F6-w1",
+   "rule": "R-10-01",
+   "V": 200,
+   "track": "slab",
+   "values": [
+    22.0,
+    18.0
+   ],
+   "chainages": [
+    38200,
+    38800
+   ],
+   "dates": [
+    "2027년 11월 8일",
+    "2028. 2. 16."
+   ],
+   "decisive": "설계 조건 변경 통보(○○과-2318, 2028. 2. 16.): 본선 기울기 조건을 1천분의 18 이하로 변경함."
+  }
+ ]
+}

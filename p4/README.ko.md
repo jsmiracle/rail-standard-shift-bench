@@ -42,6 +42,9 @@
 
 파일 목록은 [README.md](README.md#files)와 같음. 원 출력과 실행 기록(컴퓨터·사용자 이름이 들어 있음), 문항 생성기(저자들의 검증 엔진을 부름)는 넣지 않음.
 
+- 닫힌 책 문항의 정답은 이 저장소에 없음(`run_package/data/closedbook_items.jsonl`에는 프롬프트만 있음). 그래서 `checker/score_p4.py`의 `--closedbook` 옵션은 공개 파일만으로는 실행할 수 없으며, 위 표의 닫힌 책 수치는 저장된 값임.
+- 공식 기준표 결과 16/270(Qwen3-8B, V1)의 95% 구간은 P4 결과 요약에서 1.2~13.1%, P3에서 1.2~13.2%임. 건수는 같고, 사전 등록한 부트스트랩 시드가 서로 다르기 때문임(P4 `20261126`, P3 `20261121`).
+
 ```
 python p4/checker/reproduce_p4.py                                  # 모든 수치를 문항 기록에서 다시 계산, 종료 코드 0 = 모두 같음
 python p4/checker/test_p4.py p4/data/gold_test.jsonl <빈 폴더>     # 채점기 시나리오, ALL PASS

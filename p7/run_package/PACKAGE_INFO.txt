@@ -1,0 +1,26 @@
+P7 run package (research/pilot_P7/run_package): client project documents on top of the national standards table, design 2 (DESIGN_v2_ko.md, D-235).
+Pre-registration: research/pilot_P7/PREREG_P7_ko.md; P7_COMMIT.txt holds the hash of the commit that froze it (until then it holds a placeholder line and every full run refuses to start; smoke tests still run).
+Run: powershell -ExecutionPolicy Bypass -File .\run_all_windows.ps1   (README_RU.md; new folder C:\p7). Needs C:\p2 (Python, model cache); the optional last stage uses C:\p4\adapters\sft_s1..s3.
+Stages: s0_env; s1_smoke_sft (2 optimizer steps on the 8 longest training rows, registered max_length checked on every training row) and s1_smoke_8b (Qwen3-8B on the longest V1C prompt) - a failed smoke test stops every later stage; b1 qwen3_8b V1C main; b2 qwen3_8b V1 main; b3 qwen3_4b_2507 V2C main+sub; t1..t3 fine-tuning seeds 1-3, each followed by e1..e3 V2C main+sub with its adapter; p1..p3 P4 adapters V2C main (optional, last); pack.
+Scripts: run_infer.py, common.py, env_report.py and pack_p7.py from P6 (names changed to P7; run_infer.py also takes several items files in one call; env_report.py prints the plan), train_sft.py from P4, railcheck.py from P3-P6.
+No railway engine and no gold answers of the test items are in this package (train_p7.jsonl holds the answers of the TRAINING rows only; test_p7_gold.jsonl stays on the Mac). Data hashes: data/MANIFEST.json, checked before every stage.
+Verified on the Mac: tests/rehearse_mock.py (every stage with the mock backend, rerun, zip, scorer on the mock outputs) and tests/tiny_p7.py (smoke, fine-tuning and adapter inference with a tiny random model on the CPU, pinned library versions). NOT verified: the real models on the laptop with these prompts, timing.
+
+sha256 of the package files (P7_COMMIT.txt and PACKAGE_INFO.txt excepted):
+4c63b011bf78aadbadd99e8aa0c835e03f4c4d51c9f9aa16c7e1516ce42ad0c7  README_RU.md
+f8a45ff70082fd12d1f29ff64a317be86eff37c3c0d660a5e913eda342531257  config/p7_config.json
+6c9f7ae8342875c0b5c4292946f8a7bfea859bfedfda4d8c8bda1aec7a63e27d  data/MANIFEST.json
+b1a290c3a7ebc3a2f7acd09f4cca8f464f17be9cc1732bbcb96eaf037b1ddc5d  data/items_p7_main.jsonl
+e0d6dc1d918bd69402953a276b459e38c99c5fd985d9083e49aecf2701053426  data/items_p7_sub.jsonl
+1ac3ea950f83d5d7273f580b2f3559eeb1f5f9f472cb313a8bdfc400ede6db8b  data/smoke_p7.jsonl
+fe84b7be58892ba3fa511d14734d02a2c4d9ce67825c8dd2b7fd54e9e16c9c00  data/train_p7.jsonl
+34806f83f06a72c97a2933bf1a69842976dd7ba3f7a19483276c9e861cca4ae1  run_all_windows.ps1
+c0ad375f5806cb6e2077538cbb7363f2104e8fbd6a97c473c443b77138a876d5  scripts/common.py
+9509af6d8c1ef73ccfb41f1d63a6e769092aa6b147e280a15bb8f80615b7688d  scripts/env_report.py
+c78b98dba93be59d8ec70cfb7f9186dc6e604e1d7977626e90afb89d9d1d7ecf  scripts/pack_p7.py
+f4c0ca523c6312d462a86c0c639b3159cbb246c6d6dfba48cf7b5b3c9e8b3d6f  scripts/railcheck.py
+9731c3c5c381eab7e01bf0d87336753608da6ac4e0e005af0ccd38ad3cfd027b  scripts/run_infer.py
+98b4d804c462de062e8a5d4164cc51d3b35394249a375178877bd8c1272bef84  scripts/train_sft.py
+c53f56a7d5b700dfe361496746eac173b7f28a041975e31c43b1e459eca71b9f  tests/make_tiny_adapter.py
+3a468c0199f74ab0f23767c4edb4be59c38884c51be5bdea84c379b600ca5625  tests/rehearse_mock.py
+91afc270d69beda41b95faafa373b68296654966981d710b55aafacdcd9f6a3e  tests/tiny_p7.py

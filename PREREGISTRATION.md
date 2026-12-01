@@ -1,7 +1,7 @@
 # Pre-registration (English translation)
 
 > This is a translation of [`PREREGISTRATION.ko.md`](PREREGISTRATION.ko.md). The Korean text is the original and prevails where the two differ.
-> - The original was committed to the authors' private research repository on 2026-11-21 02:18 (KST), commit `742820f9a57b0bbda84ac44aa037e91e4df4a127`, and has not been changed since. SHA-256 of the original file: `a9df5d3c621e9ef99b3e10ab9ef8df39dc912b60fe896755afc1988520c6f838`.
+> - The original was committed to the authors' private research repository on 2026-11-21 02:18 (KST), commit `742820f9a57b0bbda84ac44aa037e91e4df4a127`, and has not been changed since. SHA-256 of the original file: `a9df5d3c621e9ef99b3e10ab9ef8df39dc912b60fe896755afc1988520c6f838`. To check it: `tail -n +14 PREREGISTRATION.ko.md | shasum -a 256` (in that file the original text starts at line 14).
 > - Models were run on 2026-11-23 and scored on 2026-11-24.
 > - Because that repository is private, readers cannot check the commit time from this repository alone. The hash is given so that the claim can be checked if the history is disclosed later.
 > - Internal labels in the text: `D-188` is a decision number in the research log; `C_ML_engineer_plan.md` is an internal planning note; "P1" and "P2" are earlier pilots; `engine_io`, `models`, `gen_rules` are helper modules that call the public API of the verification engine. The engine (railassist) and those helpers are not in this repository; `checker/` gives the same verdicts for the seven rules (`python checker/reproduce.py`).

@@ -4,3 +4,9 @@ hf_cache/
 outputs/
 .venv/
 .DS_Store
+reports/
+my_scores.json
+rescored.json
+p*/run_package/results/
+p*/run_package/adapters/
+p*/run_package/p*_results_*.zip

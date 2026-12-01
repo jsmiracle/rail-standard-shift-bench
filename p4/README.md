@@ -56,6 +56,9 @@ In every run no answer abstained by itself; every 'hold' was an answer that coul
 
 Not included: raw model outputs and run logs (they contain machine and user names), and the item generator (it calls the authors' verification engine).
 
+- The answers of the closed-book questions are not in this repository (`run_package/data/closedbook_items.jsonl` holds the prompts only), so the `--closedbook` option of `checker/score_p4.py` cannot be run from the published files; the closed-book counts above are the stored ones.
+- The 95% interval of the official-table result 16/270 (Qwen3-8B, V1) reads 1.2~13.1% in the P4 summary and 1.2~13.2% in P3: the count is the same, the two pre-registered bootstrap seeds differ (`20261126` in P4, `20261121` in P3).
+
 ## Reproduce
 
 ```

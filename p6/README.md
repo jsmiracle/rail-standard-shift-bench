@@ -56,6 +56,8 @@ Reading rules fixed in advance. Question 1, per seed: *learning signal* (학습 
 
 Not included: raw model outputs, the sampled answers of reward learning and the run logs (they contain machine and user names), the item generator (it calls the authors' verification engine), the run guide and the developer tests of the package.
 
+Internal labels in the verbatim pre-registration and amendment: a D-number (for example `D-230`) is a number in the authors' decision log; '짝 비교의 심사위원' (the reviewers of the pairwise comparison) means an internal mock review that the authors used to check drafts, unrelated to the review of any funding agency; `C:\p2`, `C:\p4\adapters`, `C:\p6b` and similar paths are working folders of the laptop.
+
 ## Reproduce
 
 ```

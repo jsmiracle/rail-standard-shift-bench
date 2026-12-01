@@ -2,7 +2,7 @@
 
 > 이 파일은 실험 계획을 모델 실행 전에 고정한 문서의 원문이다. 본문은 한 글자도 고치지 않았다.
 > - 원문이 연구진의 비공개 연구 저장소에 커밋된 시각: 2026-11-21 02:18 (KST), 커밋 `742820f9a57b0bbda84ac44aa037e91e4df4a127`. 그 뒤 고친 적이 없다.
-> - 원문 파일의 SHA-256: `a9df5d3c621e9ef99b3e10ab9ef8df39dc912b60fe896755afc1988520c6f838` (아래 구분선 다음부터 끝까지가 원문이다).
+> - 원문 파일의 SHA-256: `a9df5d3c621e9ef99b3e10ab9ef8df39dc912b60fe896755afc1988520c6f838` (아래 구분선 다음부터 끝까지가 원문이다. 확인 명령: `tail -n +14 PREREGISTRATION.ko.md | shasum -a 256`, 원문은 14번째 줄부터).
 > - 모델 실행: 2026-11-23. 채점: 2026-11-24.
 > - 원문에 나오는 내부 표기의 뜻: `D-188`은 연구 기록의 결정 번호, `C_ML_engineer_plan.md`는 내부 계획 문서, 'P1'과 'P2'는 앞선 예비 실험, `engine_io`·`models`·`gen_rules`는 검증 엔진의 공개 API를 부르는 보조 모듈이다. 검증 엔진(railassist)과 이 보조 모듈은 이 저장소에 없다. 이 저장소의 `checker/`가 일곱 규칙에 대해 같은 판정을 낸다(`python checker/reproduce.py`).
 > - 원문의 파일 경로와 이 저장소의 대응: `code/p3gen/score_p3.py` → `checker/score.py`, `data/items_public.jsonl` → `data/items.jsonl`, `data/gold.jsonl` → `data/gold.jsonl`.

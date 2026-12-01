@@ -13,6 +13,8 @@ A small pre-registered benchmark: 90 design-condition documents (Korean), 540 ch
 > **Follow-up pilot P5 (run 2026-11-28):** the real 2022 amendment notice and its transitional provisions instead of synthetic documents, with untrained models and the supervised adapters of P4. Data, scorer, per-item results and a reproduction script are in [`p5/`](p5/README.md).
 >
 > **Follow-up pilot P6 (run 2026-11-28):** a short reward-learning run with dynamic sampling, started from the supervised adapters of P4 and run again under a pre-registered amendment after the first attempt ran out of GPU memory. Data, scorer, per-item results and a reproduction script are in [`p6/`](p6/README.md).
+>
+> **Follow-up pilot P7 (run 2026-11-30):** client conditions (task order, later letters, approvals, annexes) on top of a standards table whose edition a database has chosen, with untrained models and supervised fine-tuning on other condition types; three sentences taken from a real task order are masked in the published files. Data, scorer, per-item results and a reproduction script are in [`p7/`](p7/README.md).
 
 ![How a condition reaches the checker, and what goes wrong](docs/pipeline_en.svg)
 
@@ -247,7 +249,10 @@ results/env_run.json      environment of the published run
 run/                      runner for the three open models (no scoring inside)
 PREREGISTRATION.ko.md     pre-registration, original text
 PREREGISTRATION.md        pre-registration, English translation
+QUICKSTART.md             quick start: recompute the numbers, score your own model, re-run (QUICKSTART.ko.md: Korean)
 docs/                     figures of this README
+p4/ p5/ p6/ p7/           follow-up pilots P4 to P7, each with its own README, pre-registration, data, checker,
+                          results and run package
 ```
 
 ## Data format
@@ -311,7 +316,7 @@ Windows 11, Python 3.12.10, PyTorch 2.14.1 (CUDA 12.6 build), transformers 5.22.
 
 ## Licence and sources
 
-- Code (`checker/`, `run/`): MIT, see [`LICENSE`](LICENSE).
+- Code (`checker/`, `run/`, and in `p4/` to `p7/` the scripts in `checker/` and `run_package/`): MIT, see [`LICENSE`](LICENSE).
 - Data, results, figures and texts written by the authors: CC BY 4.0, see [`LICENSE-DATA.md`](LICENSE-DATA.md).
 - The current-clause sentences and table values follow the notice 「철도의 건설기준에 관한 규정」 of the Ministry of Land, Infrastructure and Transport of the Republic of Korea as registered in the authors' engine profile (Notice No. 2025-244; the alignment clauses have the content of Notice No. 2022-774). They were entered from copies of the notice and have not been checked against the official gazette. Tables are written out as plain text and some provisos are left out (marked in the documents).
 - **Not for engineering use.** This is evaluation material for language models, not a copy of the standard. Check the official notice before any design decision.
@@ -319,6 +324,8 @@ Windows 11, Python 3.12.10, PyTorch 2.14.1 (CUDA 12.6 build), transformers 5.22.
 ## Planned next steps
 
 These are plans, not results: documents from real practice with answers marked independently by railway design engineers, more rules, standards tables with other limit values, and a comparison of untrained and trained models on the same measure.
+
+Two of these have since been done as pilots, in P4 to P7 (`p4/` to `p7/`): standards tables with changed limit values, and the comparison of a model before and after supervised fine-tuning on the same measure. They are small pilots; each folder states its limits. [`QUICKSTART.md`](QUICKSTART.md) shows how to recompute their numbers.
 
 ## Citing and contact
 
