@@ -4,7 +4,7 @@
 
 A small pre-registered benchmark: 90 design-condition documents (Korean), 540 checks of design values, a baseline for three open language models, and a short checker that reproduces every published number without a GPU.
 
-[한국어 README](README.ko.md) · [Pre-registration](PREREGISTRATION.md) · [Reproduce in one command](#reproduce-the-numbers) · [Licence](#licence-and-sources)
+[한국어 README](README.ko.md) · **[Quick start: install, run, score](QUICKSTART.md)** · [Pre-registration](PREREGISTRATION.md) · [Reproduce in one command](#reproduce-the-numbers) · [Licence](#licence-and-sources)
 
 > **Status: pilot study, November 2026.** By the rule fixed before the run, the main result is **inconclusive**. Please read [What the result shows and does not show](#what-the-result-shows-and-does-not-show) before quoting a number.
 >
